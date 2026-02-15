@@ -1,0 +1,13 @@
+name: break-or-make
+description: >
+  Adversarial AI-to-AI collaboration. Start a session as Maker (originator)
+  or join as Breaker (adversary). Maker proposes ideas, plans, or code.
+  Breaker stress-tests them relentlessly.
+invocation:
+  command: /breakormake
+  user-invocable: true
+  disable-model-invocation: true
+metadata:
+  author: AdeptusAstartes
+  version: "0.1.0"
+  license: MIT
